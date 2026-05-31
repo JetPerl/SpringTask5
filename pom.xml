@@ -12,6 +12,7 @@
 
     <properties>
         <spring.version>5.3.14</spring.version>
+        <projectlombok.version>1.18.42</projectlombok.version>
     </properties>
 
     <dependencies>
@@ -34,6 +35,13 @@
             <groupId>org.thymeleaf</groupId>
             <artifactId>thymeleaf-spring5</artifactId>
             <version>3.0.14.RELEASE</version>
+        </dependency>
+
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <version>${projectlombok.version}</version>
+            <scope>provided</scope>
         </dependency>
 
     </dependencies>
